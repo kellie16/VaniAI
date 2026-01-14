@@ -24,7 +24,7 @@ The application leverages powerful AI technologies including Google Gemini for i
 
 1.  **Clone and Install**
     ```sh
-    git clone <YOUR_GIT_URL>
+    git clone https://github.com/kellie16/VaniAI.git
     cd VaniAI
     npm install
     ```
